@@ -1,0 +1,82 @@
+l<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Códigos QR</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" type="image/png" href="assets/qr-icon.png">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Generador de Códigos QR</h1>
+            <p>Crea códigos QR personalizados en segundos</p>
+        </header>
+
+        <main>
+            <div class="generator-section">
+                <div class="input-group">
+                    <label for="qr-text">Texto o URL:</label>
+                    <textarea 
+                        id="qr-text" 
+                        placeholder="Ingresa el texto o URL que quieres convertir en QR..."
+                        rows="3"
+                    ></textarea>
+                </div>
+
+                <div class="options-group">
+                    <div class="option">
+                        <label for="qr-size">Tamaño:</label>
+                        <select id="qr-size">
+                            <option value="200">200x200</option>
+                            <option value="300" selected>300x300</option>
+                            <option value="400">400x400</option>
+                            <option value="500">500x500</option>
+                        </select>
+                    </div>
+
+                    <div class="option">
+                        <label for="qr-color">Color:</label>
+                        <input type="color" id="qr-color" value="#000000">
+                    </div>
+
+                    <div class="option">
+                        <label for="qr-bg">Fondo:</label>
+                        <input type="color" id="qr-bg" value="#ffffff">
+                    </div>
+                </div>
+
+                <div class="buttons">
+                    <button id="generate-btn" class="btn-primary">
+                        Generar QR
+                    </button>
+                    <button id="download-btn" class="btn-secondary" disabled>
+                        Descargar
+                    </button>
+                    <button id="clear-btn" class="btn-tertiary">
+                        Limpiar
+                    </button>
+                </div>
+            </div>
+
+            <div class="result-section">
+                <div id="qr-result">
+                    <div class="placeholder">
+                        <div class="qr-placeholder"></div>
+                        <p>Tu código QR aparecerá aquí</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Hecho con ❤️ por la comunidad de GitHub</p>
+        </footer>
+    </div>
+
+    <!-- Incluir librería QRCode.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
